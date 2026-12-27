@@ -1,20 +1,44 @@
 @import "tailwindcss";
 
 @theme {
-  --color-cream-bg: #FAF7F2;
-  --color-cream-subtle: #F3EDE2;
+  /* New Mizan Visual Design System */
+  --color-primary-bg: #FFFFFF;
+  --color-off-white: #F8FAF8;
+  --color-primary-green: #1E7A4C;
+  --color-dark-green: #0F3D26;
+  --color-accent-orange: #F97316;
+  --color-accent-orange-hover: #EA580C;
+
+  /* Mapped legacy tokens so existing pages (AI, Auth, Admin) seamlessly match */
+  --color-cream-bg: #FFFFFF;
+  --color-cream-subtle: #F8FAF8;
   --color-surface: #FFFFFF;
-  --color-border-warm: #E6DDD0;
-  --color-forest-900: #1B3B2B;
-  --color-forest-800: #28513C;
-  --color-terracotta-600: #C85A32;
-  --color-macro-protein: #2563EB;
-  --color-macro-carbs: #D97706;
-  --color-macro-fat: #DC2626;
+  --color-border-warm: #E5ECE7;
+  --color-forest-900: #0F3D26;
+  --color-forest-800: #1E7A4C;
+  --color-terracotta-600: #F97316;
+
+  /* Macro colors */
+  --color-macro-protein: #1E7A4C;
+  --color-macro-carbs: #F97316;
+  --color-macro-fat: #0F3D26;
+}
+
+html {
+  scroll-behavior: smooth;
 }
 
 body {
-  background-color: var(--color-cream-bg);
-  color: var(--color-forest-900);
+  background-color: var(--color-primary-bg);
+  color: var(--color-dark-green);
   font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+/* Hide horizontal scrollbar cleanly where needed */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
 }
