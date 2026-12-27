@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import "./globals.css";
+import "globals.css";
 import { LocaleProvider } from "@/lib/i18n/LocaleContext";
 import { Navbar } from "@/components/Navbar";
 
